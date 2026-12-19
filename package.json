@@ -1,0 +1,15 @@
+{
+  "name": "gurusurbhi",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}

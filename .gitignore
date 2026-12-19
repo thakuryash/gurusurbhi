@@ -1,0 +1,4 @@
+node_modules/
+dist/
+photos/*.webp
+apple-touch-icon.png
